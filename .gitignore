@@ -1,0 +1,16 @@
+# Build artifacts
+bin/
+obj/
+publish/
+
+# Visual Studio/VS Code
+.vs/
+.vscode/
+
+# User-specific
+*.user
+*.suo
+*.userprefs
+
+# Logs
+*.log
